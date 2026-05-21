@@ -1,0 +1,116 @@
+cv:
+  name: Dongha Yoon
+  label: Software Engineer / Systems Researcher
+  email: cs.donghayoon@gmail.com
+  location: "United States"
+  image: ""
+  summary: >
+    Systems researcher and software engineer focused on memory, storage, and
+    system software for large-scale AI infrastructure. M.S. student at Virginia
+    Tech (NECSST Lab, Prof. Sam H. Noh). Incoming Software Engineer at NVIDIA
+    (NCCL team).
+
+  social_networks:
+    - network: GitHub
+      username: dongha-yoon
+    - network: LinkedIn
+      username: dongha-yoon-6956851ba
+
+  sections:
+    Education:
+      - institution: Virginia Polytechnic Institute and State University (Virginia Tech)
+        location: Blacksburg, VA
+        url: https://www.vt.edu/
+        area: Computer Science
+        studyType: M.S.
+        start_date: 2023-01
+        end_date: 2026-05
+        highlights:
+          - "GPA: 3.32 / 4.0"
+          - "NECSST Lab (Prof. Sam H. Noh)"
+
+      - institution: Ulsan National Institute of Science and Technology (UNIST)
+        location: Ulsan, South Korea
+        url: https://www.unist.ac.kr/
+        area: "Computer Science (Major), Mechanical Engineering (Minor)"
+        studyType: B.S.
+        start_date: 2015-02
+        end_date: 2022-08
+        highlights:
+          - "GPA: Major 3.51 / 4.3, Overall 3.21 / 4.3"
+
+    Industry Experience:
+      - company: NVIDIA
+        position: Software Engineer
+        location: "United States"
+        start_date: 2026-05
+        highlights:
+          - GPU Communications and Networking Team (NCCL)
+
+      - company: SK Hynix America
+        position: AI Systems Research Intern
+        location: "United States"
+        start_date: 2025-05
+        end_date: 2026-04
+        highlights:
+          - Accelerated rack-scale disaggregated LLM inference using CXL shared memory
+          - Reduced average and p99 TTFT by up to 9.8× and 6.2×, respectively
+          - Extended NVIDIA Dynamo, vLLM, and NIXL (UCX)
+          - Demonstrated system at FMS'25
+          - Manuscript submitted to SOSP'26 and arXiv
+
+      - company: SK Hynix America
+        position: AI Storage System Research Intern
+        location: "United States"
+        start_date: 2024-06
+        end_date: 2024-08
+        highlights:
+          - Implemented computational storage for optimizer offloading and checkpointing
+          - Reduced data transfer and GPU memory usage by 44% and 65%
+          - Extended DeepSpeed ZeRO-Offload
+          - Demonstrated system at SC'24
+
+    Academic Experience:
+      - company: NECSST Lab, Virginia Tech
+        position: M.S. Student (Advisor — Prof. Sam H. Noh)
+        location: Blacksburg, VA
+        start_date: 2023-01
+        end_date: 2026-05
+        highlights:
+          - HW/SW co-design for CXL-based SSD architectures
+          - Memory and storage system design for LLM training and inference
+
+      - company: NECSST Lab, UNIST
+        position: Undergraduate Research Intern (Advisor — Prof. Sam H. Noh)
+        location: Ulsan, South Korea
+        start_date: 2020-12
+        end_date: 2022-08
+        highlights:
+          - Investigated integration of persistent memory into key-value stores
+          - Optimized key-value stores for Zoned Namespace (ZNS) SSDs
+
+    Publications:
+      - title: "Cylon: Fast and Accurate Full-System Emulation of CXL-SSDs"
+        authors:
+          - Dongha Yoon
+        publisher: "USENIX FAST 2026"
+        releaseDate: 2026
+        url: https://www.usenix.org/conference/fast26/presentation/yoon
+        summary: "Source code: https://github.com/MoatLab/Cylon"
+
+      - title: "TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack-Scale"
+        authors:
+          - Dongha Yoon
+        publisher: "arXiv preprint"
+        releaseDate: 2024
+        url: https://arxiv.org/abs/2512.18194
+        summary: Submitted to SOSP'26.
+
+    Skills:
+      - name: Languages
+        icon: fa-solid fa-code
+        keywords: "C, C++, Python"
+
+      - name: Frameworks & Systems
+        icon: fa-solid fa-microchip
+        keywords: "Linux Kernel, NVIDIA Dynamo, NIXL (UCX), vLLM, QEMU, OpenMP, DeepSpeed"
